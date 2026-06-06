@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --canvas-bg: #f7f7f5;
+  --surface: #ffffff;
+  --surface-muted: #f2f1ee;
+  --ink: #1f1f1d;
+  --muted: #77736c;
+  --line: #ded9cf;
+  --line-soft: #ebe7df;
+  --selection-blue: #3f7cff;
+  --danger: #a33224;
+  --danger-soft-bg: rgba(163, 50, 36, 0.07);
+  --danger-soft-line: rgba(163, 50, 36, 0.22);
+  --foreground: #1f1f1d;
+  --canvas: #f7f7f5;
+  --background: var(--canvas-bg);
+  --panel: var(--surface);
+  --panel-strong: var(--surface);
+  --accent: var(--selection-blue);
+  --accent-strong: #235dde;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-width: 1280px;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family:
+    "Avenir Next",
+    "Helvetica Neue",
+    Helvetica,
+    Arial,
+    sans-serif;
+  letter-spacing: 0;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: rgba(63, 124, 255, 0.18);
+}
